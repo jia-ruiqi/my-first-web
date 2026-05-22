@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>贾瑞琦 · 数字花园</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <!-- 1. 个人简介 -->
+    <section class="hero" id="hero" data-egg-trigger aria-label="个人简介">
+      <div class="hero__inner hero-enter">
+        <div class="hero__avatar-wrap">
+          <img
+            class="hero__avatar"
+            src="imgs/edf3af2deb3703a963004fa3ea791454.jpg"
+            alt="贾瑞琦"
+            width="120"
+            height="120"
+          />
+        </div>
+        <h1 class="hero__name">贾瑞琦</h1>
+        <p class="hero__typewriter-line">
+          <span class="hero__type-prefix">我是</span>
+          <span class="hero__typewriter-wrap">
+            <span id="heroTypewriter" aria-live="polite"></span><span class="hero__cursor" aria-hidden="true"></span>
+          </span>
+        </p>
+        <p class="hero__tagline">你好，欢迎来我的数字花园。</p>
+
+        <div class="time-capsule" id="timeCapsule" aria-label="时间胶囊">
+          <div class="time-capsule__block">
+            <div class="time-capsule__head">
+              <span class="time-capsule__label">⏳ <span id="capsuleYear">2026</span> 年进度</span>
+              <span class="time-capsule__stat" id="yearPercent">—</span>
+            </div>
+            <div class="time-capsule__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="yearProgressBar">
+              <div class="time-capsule__fill time-capsule__fill--year" id="yearProgressFill"></div>
+            </div>
+            <p class="time-capsule__meta" id="yearMeta"></p>
+          </div>
+
+          <div class="time-capsule__divider" aria-hidden="true"></div>
+
+          <div class="time-capsule__block">
+            <div class="time-capsule__head">
+              <span class="time-capsule__label">🎓 大学生活第</span>
+              <span class="time-capsule__stat time-capsule__stat--days"><span id="codeDays">—</span><small> 天</small></span>
+            </div>
+            <div class="time-capsule__track" role="progressbar" aria-valuemin="0" aria-valuemax="365" aria-valuenow="0" id="codeProgressBar">
+              <div class="time-capsule__fill time-capsule__fill--code" id="codeProgressFill"></div>
+            </div>
+            <p class="time-capsule__meta" id="codeMeta"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 照片轮播 -->
+    <section class="carousel-section reveal" aria-label="照片轮播">
+      <div class="carousel-card">
+        <div class="carousel" id="carousel">
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carouselTrack">
+              <div class="carousel__slide is-active">
+                <img src="imgs/屏幕截图 2026-05-21 000207.png" alt="个人资料" loading="eager" />
+              </div>
+              <div class="carousel__slide">
+                <img src="imgs/4d4b6a580bdb864ce4b32f5564a98d71.jpg" alt="校园活动" loading="lazy" />
+              </div>
+              <div class="carousel__slide">
+                <img src="imgs/5d8b01cbb3b23d1c20819ce786fa9fd4.jpg" alt="生活记录" loading="lazy" />
+              </div>
+              <div class="carousel__slide">
+                <img src="imgs/6ef273a42b52f668c82b00a72b36fa25.jpg" alt="旅途瞬间" loading="lazy" />
+              </div>
+              <div class="carousel__slide">
+                <img src="imgs/7c4d3966a4ab8232549673828b1a0344.jpg" alt="风景掠影" loading="lazy" />
+              </div>
+              <div class="carousel__slide">
+                <img src="imgs/7e393d36d2aa63663d23af3b30d98748.jpg" alt="参观纪实" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <button type="button" class="carousel__arrow carousel__arrow--prev" id="carouselPrev" aria-label="上一张">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="carousel__arrow carousel__arrow--next" id="carouselNext" aria-label="下一张">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="轮播指示"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 我的作品集 -->
+    <section class="portfolio reveal" id="portfolio" aria-label="我的作品集">
+      <header class="portfolio__header">
+        <h2 class="portfolio__title">我的作品集</h2>
+        <p class="portfolio__lead">这里存放着我近期的一些得意之作</p>
+      </header>
+
+      <div class="portfolio__grid">
+        <a href="#" class="portfolio-card" target="_blank" rel="noopener noreferrer">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/fa337c46a3f0732145c158fb53077cd3.jpg" alt="工业光影纪实" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">工业光影纪实</h3>
+            <p class="portfolio-card__desc">记录钢铁车间里的温度、线条与光影层次</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">摄影</span>
+              <span class="tag">UI 设计</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="#" class="portfolio-card" target="_blank" rel="noopener noreferrer">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/4d4b6a580bdb864ce4b32f5564a98d71.jpg" alt="校园旗手时刻" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">校园旗手时刻</h3>
+            <p class="portfolio-card__desc">北科大活动现场，捕捉青春与仪式感并存的一瞬</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">摄影</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="#" class="portfolio-card" target="_blank" rel="noopener noreferrer">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/屏幕截图 2026-05-21 000207.png" alt="华韵铸鼎调研" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">华韵铸鼎文化调研</h3>
+            <p class="portfolio-card__desc">将冶金专业背景与传统锡文化结合的意向调研表</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">UI 设计</span>
+              <span class="tag">Python</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="#" class="portfolio-card" target="_blank" rel="noopener noreferrer">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/5d8b01cbb3b23d1c20819ce786fa9fd4.jpg" alt="旅途掠影" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">旅途掠影</h3>
+            <p class="portfolio-card__desc">行走中的风景与人文片段，用镜头串联故事</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">摄影</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="#" class="portfolio-card" target="_blank" rel="noopener noreferrer">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/7c4d3966a4ab8232549673828b1a0344.jpg" alt="自然风光集" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">自然风光集</h3>
+            <p class="portfolio-card__desc">天空、山峦与光线交织的户外摄影练习</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">摄影</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="index.html" class="portfolio-card">
+          <div class="portfolio-card__thumb">
+            <img src="imgs/edf3af2deb3703a963004fa3ea791454.jpg" alt="个人数字花园" loading="lazy" width="640" height="360" />
+            <div class="portfolio-card__overlay" aria-hidden="true">
+              <span class="portfolio-card__view">查看</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <h3 class="portfolio-card__title">个人数字花园</h3>
+            <p class="portfolio-card__desc">一个基于 HTML / CSS / JS 的极简单页个人网站</p>
+            <div class="portfolio-card__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <span class="portfolio-card__action">查看详情
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. AI 对话 -->
+    <section class="chat-section reveal" id="chat" aria-label="AI 助手">
+      <div class="chat-app" id="chatApp">
+        <header class="chat-app__header">
+          <h2 class="chat-app__title">🤖 我的 AI 助手</h2>
+          <button type="button" class="chat-app__reset" id="chatReset" aria-label="重置对话" title="重置对话">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6h14z"/>
+              <path d="M10 11v6M14 11v6"/>
+            </svg>
+          </button>
+        </header>
+
+        <div class="chat-app__body" id="chatBody">
+          <div class="chat-messages" id="chatMessages" role="log" aria-live="polite">
+            <div class="chat-welcome" id="chatWelcome">
+              <p class="chat-welcome__text">嗨！我是<strong>贾瑞琦</strong>的 AI 助手，有什么我可以帮你的吗？</p>
+              <div class="chat-quick">
+                <button type="button" class="chat-quick__btn" data-prompt="介绍一下博主">介绍一下博主</button>
+                <button type="button" class="chat-quick__btn" data-prompt="推荐一张照片">推荐一张照片</button>
+                <button type="button" class="chat-quick__btn" data-prompt="这个网站是做什么的？">这个网站是做什么的？</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="chat-app__footer" id="chatForm">
+          <input
+            type="text"
+            class="chat-app__input"
+            id="chatInput"
+            placeholder="发送消息..."
+            autocomplete="off"
+            aria-label="消息输入"
+          />
+          <button type="submit" class="chat-app__send" id="chatSend" aria-label="发送" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. 页脚社交 -->
+  <footer class="footer reveal">
+    <nav class="footer__social" aria-label="社交媒体">
+      <!-- Bilibili -->
+      <a href="https://b23.tv/C20BbbL"
+         class="footer__link"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="哔哩哔哩"
+         title="前往 Bilibili">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.813 4.653h.854c1.51.054 2.769 1.216 2.826 2.64V16.71c-.057 1.424-1.315 2.586-2.826 2.64h-.854l-2.473 2.331c-.483.453-1.247.258-1.412-.363l-.006-.093V19.35h-4.848v1.872c0 .533-.428.966-.957.966a.96.96 0 0 1-.68-.273L4.94 19.35h-.854c-1.51-.054-2.769-1.216-2.826-2.64V7.293c.057-1.424 1.315-2.586 2.826-2.64h.854l2.473-2.331c.483-.453 1.247-.258 1.412.363l.006.093v1.872h4.848V4.653c0-.533.428-.966.957-.966.262 0 .51.107.68.273l2.318 2.333zM6.82 9.12c-.668 0-1.21.542-1.21 1.21v2.34c0 .668.542 1.21 1.21 1.21.669 0 1.21-.542 1.21-1.21v-2.34c0-.668-.541-1.21-1.21-1.21zm10.36 0c-.668 0-1.21.542-1.21 1.21v2.34c0 .668.542 1.21 1.21 1.21.669 0 1.21-.542 1.21-1.21v-2.34c0-.668-.541-1.21-1.21-1.21z"/>
+        </svg>
+      </a>
+    
+      <!-- 抖音 -->
+      <a href="https://v.douyin.com/8HCOclnO7NE/"
+         class="footer__link"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="抖音"
+         title="前往 抖音">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.47.06-2.94-.27-4.29-1.1-2.11-1.62-3.34-4.38-3.36-7.19-.01-2.94 1.26-5.79 3.26-7.73 1.37-1.31 3.16-2.1 5.07-2.11.41-.02.82.05 1.2.27v3.72c-.29-.13-.61-.22-.93-.27-1.3-.24-2.67.14-3.69 1.06-1.04.98-1.32 2.62-.89 4.02.42 1.39 1.6 2.39 3.01 2.63 1.4.24 2.86-.12 3.97-1.02 1.18-.93 1.62-2.59 1.19-4.03-.09-.28-.23-.54-.4-.77.24.07.48.11.72.12V6.79c-1.16.06-2.32-.35-3.2-1.15-.88-.8-1.37-1.95-1.37-3.16V.02h.02z"/>
+        </svg>
+      </a>
+    
+      <!-- 小红书 -->
+      <a href="https://xhslink.com/m/uQDqP3G2tZ"
+         class="footer__link"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="小红书"
+         title="前往 小红书">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.92 11.07c-.11.31-.38.53-.72.53h-2.22v1.78c0 .41-.34.75-.75.75h-1.4c.41 0 .75-.34.75-.75v-1.78H9.08c-.34 0-.61-.22-.72-.53-.11-.31-.04-.66.18-.9l1.82-2.04-1.82-2.04c-.22-.24-.29-.59-.18-.9.11-.31.38-.53.72-.53h2.22V6.81c0-.41.34-.75.75-.75h1.4c.41 0 .75.34.75.75v1.78h2.22c.34 0 .61.22.72.53.11.31.04.66-.18.9l-1.82 2.04 1.82 2.04c.22.24.29.59.18.9z"/>
+        </svg>
+      </a>
+    
+      <!-- 快手 -->
+      <a href="https://v.kuaishou.com/Jsptw2nt"
+         class="footer__link"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="快手"
+         title="前往 快手">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.453 6.318c-1.223-1.28-2.96-2.03-4.853-2.03-1.892 0-3.629.75-4.852 2.03-1.224 1.28-1.948 3.02-1.948 4.88 0 1.86.724 3.59 1.948 4.878 1.223 1.28 2.96 2.03 4.852 2.03 1.893 0 3.63-.75 4.853-2.03 1.224-1.28 1.948-3.02 1.948-4.878 0-1.86-.724-3.6-1.948-4.88zM12 16.5c-2.484 0-4.5-2.015-4.5-4.5S9.516 7.5 12 7.5s4.5 2.015 4.5 4.5-2.016 4.5-4.5 4.5z"/>
+        </svg>
+      </a>
+    
+      <!-- 邮箱 -->
+      <a href="mailto:3609345719@qq.com"
+         class="footer__link footer__link--email"
+         aria-label="邮箱"
+         title="发送邮件">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+    </nav>
+    <p class="footer__copy">© 2026 贾瑞琦 · 设计于地球。</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
